@@ -1,0 +1,6 @@
+{
+  "name": "ADI PUTRA SN - Pendamping KPR",
+  "description": "Website personal premium untuk konsultan KPR Indonesia dengan simulasi kalkulator interaktif dan cek kelayakan kredit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
